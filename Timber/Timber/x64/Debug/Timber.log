@@ -1,0 +1,13 @@
+﻿  Timber.cpp
+C:\SFML64\include\SFML\System\Exception.hpp(41,47): warning C4275: non dll-interface class 'std::runtime_error' used as base for dll-interface class 'sf::Exception'
+  (compiling source file 'Timber.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\stdexcept(100,30):
+      see declaration of 'std::runtime_error'
+      C:\SFML64\include\SFML\System\Exception.hpp(41,23):
+      see declaration of 'sf::Exception'
+  
+D:\AluCiclesGS1\Pau Solé\Prog\Timber\Timber\Timber.cpp(507,50): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+D:\AluCiclesGS1\Pau Solé\Prog\Timber\Timber\Timber.cpp(527,50): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+D:\AluCiclesGS1\Pau Solé\Prog\Timber\Timber\Timber.cpp(888,66): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\AluCiclesGS1\Pau Solé\Prog\Timber\Timber\Timber.cpp(889,22): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+  Timber.vcxproj -> D:\AluCiclesGS1\Pau Solé\Prog\Timber\x64\Debug\Timber.exe
